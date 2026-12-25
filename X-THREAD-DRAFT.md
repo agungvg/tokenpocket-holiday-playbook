@@ -2,7 +2,7 @@
 
 Status: DRAFT ONLY. Not posted. Lyso posts from his own X account, follows @TokenPocket_TP first.
 Attach: video `tokenpocket-holiday-playbook.mp4` to post 1 (or thumbnail.png + frames as illustrated images).
-Every post below is ≤280 characters. Official tutorial links are in posts 3, 5 and 7 (requirement: a relevant official tutorial link with the post).
+Every post below is ≤280 characters under X counting (URLs count as 23 chars via t.co). Official tutorial links are in posts 3, 5 and 7 (requirement: a relevant official tutorial link with the post).
 
 ---
 
