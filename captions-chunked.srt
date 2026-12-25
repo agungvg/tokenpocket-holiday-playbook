@@ -1,0 +1,86 @@
+1
+00:00:00,000 --> 00:00:07,320
+You have stablecoins, but zero gas token. Your money is
+right there, and still stuck. This holiday playbook shows
+
+2
+00:00:07,320 --> 00:00:10,883
+three TokenPocket transfer moves that fix exactly that.
+
+3
+00:00:11,060 --> 00:00:18,765
+Move one: pay Solana fees with a supported token. Move
+two: alternative fee payment on EVM networks and TRON.
+
+4
+00:00:18,765 --> 00:00:23,218
+Move three: eligible free transfers, plus a daily TRON
+subsidy.
+
+5
+00:00:23,395 --> 00:00:30,504
+On Solana, start your transfer, open the network fee
+payment method, and select a supported token to cover the
+
+6
+00:00:30,504 --> 00:00:36,126
+fee. Review the exact amount due on screen before you
+confirm. No SOL top-up run first.
+
+7
+00:00:36,303 --> 00:00:44,840
+The same idea covers Ethereum, BNB Chain, Base, Polygon,
+Arbitrum, and TRON. On TRON, for example, you can pay the
+
+8
+00:00:44,840 --> 00:00:52,852
+network fee with USDT or USDD where supported. Some EVM
+networks may first prompt an EIP-7702 smart account
+
+9
+00:00:52,852 --> 00:00:53,451
+upgrade.
+
+10
+00:00:53,628 --> 00:01:03,854
+Better still, eligible routes get two free transfers a
+day. Ethereum with EURC. BNB Chain with USDT, USDC, USD1,
+
+11
+00:01:03,854 --> 00:01:14,079
+or U. Polygon with USDT, USDC, or DAI. And Base with EURC
+or USDC. Free means the screen says Gas-Free, Free, or
+
+12
+00:01:14,079 --> 00:01:14,536
+zero.
+
+13
+00:01:14,713 --> 00:01:22,073
+On TRON, claim before you send. Open your TRON wallet, tap
+Transfer, tap Subsidy, then Claim. It may cover up to one
+
+14
+00:01:22,073 --> 00:01:27,593
+hundred percent of the fee, but the daily pool is limited
+and first-come, first-served.
+
+15
+00:01:27,770 --> 00:01:35,708
+Before confirming, run the ten-second checklist. Same
+network, same token, correct address. Fee line free, or an
+
+16
+00:01:35,708 --> 00:01:42,158
+amount you accept. Quota or subsidy actually applied. And
+never share your recovery phrase.
+
+17
+00:01:42,335 --> 00:01:49,265
+Send stablecoins. Skip the gas hunt. Try it in
+TokenPocket, check the fee on screen, and read the
+
+18
+00:01:49,265 --> 00:01:54,195
+official guides linked below. Happy holidays, and happy
+transferring.

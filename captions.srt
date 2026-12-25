@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:10,883
+You have stablecoins, but zero gas token. Your money is right there, and still stuck. This holiday playbook shows three TokenPocket transfer moves that fix exactly that.
+
+2
+00:00:11,060 --> 00:00:23,218
+Move one: pay Solana fees with a supported token. Move two: alternative fee payment on EVM networks and TRON. Move three: eligible free transfers, plus a daily TRON subsidy.
+
+3
+00:00:23,395 --> 00:00:36,126
+On Solana, start your transfer, open the network fee payment method, and select a supported token to cover the fee. Review the exact amount due on screen before you confirm. No SOL top-up run first.
+
+4
+00:00:36,303 --> 00:00:53,451
+The same idea covers Ethereum, BNB Chain, Base, Polygon, Arbitrum, and TRON. On TRON, for example, you can pay the network fee with USDT or USDD where supported. Some EVM networks may first prompt an EIP-7702 smart account upgrade.
+
+5
+00:00:53,628 --> 00:01:14,536
+Better still, eligible routes get two free transfers a day. Ethereum with EURC. BNB Chain with USDT, USDC, USD1, or U. Polygon with USDT, USDC, or DAI. And Base with EURC or USDC. Free means the screen says Gas-Free, Free, or zero.
+
+6
+00:01:14,713 --> 00:01:27,593
+On TRON, claim before you send. Open your TRON wallet, tap Transfer, tap Subsidy, then Claim. It may cover up to one hundred percent of the fee, but the daily pool is limited and first-come, first-served.
+
+7
+00:01:27,770 --> 00:01:42,158
+Before confirming, run the ten-second checklist. Same network, same token, correct address. Fee line free, or an amount you accept. Quota or subsidy actually applied. And never share your recovery phrase.
+
+8
+00:01:42,335 --> 00:01:54,195
+Send stablecoins. Skip the gas hunt. Try it in TokenPocket, check the fee on screen, and read the official guides linked below. Happy holidays, and happy transferring.

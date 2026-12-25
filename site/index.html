@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Onchain Holiday Playbook — TokenPocket</title>
+<meta name="description" content="Send stablecoins without hunting a gas token: Solana fee tokens, EVM + TRON alternative fees, free transfers and the TRON Daily Subsidy in TokenPocket.">
+<style>
+:root{--bg:#07131f;--panel:#0d2234;--panel2:#102c42;--ink:#f0f7fc;--mut:#a4bacb;--teal:#20d3b2;--gold:#f5c542;--blue:#4da3ff;--red:#eb5757;--line:#264a66}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+header{padding:22px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.04em}.logo span{color:var(--teal)}
+nav a{color:var(--mut);text-decoration:none;margin-left:20px;font-size:15px}
+nav a:hover{color:var(--ink)}
+.hero{padding:56px 0 40px}
+.kicker{color:var(--teal);font-weight:700;letter-spacing:.14em;font-size:13px;text-transform:uppercase}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.08;margin:14px 0 18px;max-width:14ch}
+.lede{color:var(--mut);font-size:20px;max-width:62ch}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{background:var(--teal);color:#04241c;font-weight:800;padding:14px 24px;border-radius:12px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.dots{display:flex;gap:26px;padding:8px 0 0}
+.dots i{width:9px;height:9px;border-radius:50%;background:var(--teal);display:block}
+.dots i:nth-child(3n){background:var(--gold)}
+section{padding:44px 0}
+h2{font-size:32px;line-height:1.2;margin-bottom:12px}
+.sub{color:var(--mut);max-width:68ch;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px}
+.card .num{font-size:40px;font-weight:800}
+.card h3{margin:8px 0 10px;font-size:21px}
+.card p{color:var(--mut)}
+.card a{color:var(--teal);font-weight:700;text-decoration:none}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+th,td{padding:15px 18px;text-align:left;border-bottom:1px solid var(--line)}
+th{color:var(--mut);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+td b{color:var(--teal)}
+ol.steps{list-style:none;counter-reset:s;display:grid;gap:14px}
+ol.steps li{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 22px 20px 84px;position:relative;color:var(--mut)}
+ol.steps li b{color:var(--ink)}
+ol.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:16px;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;display:grid;place-items:center;font-size:20px}
+.note{background:var(--panel2);border-left:4px solid var(--gold);border-radius:12px;padding:18px 22px;color:var(--mut);margin-top:22px}
+.note b{color:var(--gold)}
+.check{display:grid;gap:12px}
+.check div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--mut)}
+.check b{color:var(--teal)}
+footer{border-top:1px solid var(--line);padding:34px 0 54px;color:var(--mut);font-size:15px}
+footer a{color:var(--teal)}
+@media(max-width:640px){nav a{margin-left:12px}.hero{padding-top:34px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">TOKENPOCKET <span>HOLIDAY PLAYBOOK</span></div>
+  <nav><a href="#solana">Solana</a><a href="#evm-tron">EVM + TRON</a><a href="#free">Free</a><a href="#subsidy">Subsidy</a></nav>
+</header>
+<div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<div class="hero">
+  <p class="kicker">Stablecoins in · Gas token: zero · Stuck? Not anymore</p>
+  <h1>Send stablecoins. Skip the gas hunt.</h1>
+  <p class="lede">You have USDT but no SOL, ETH, BNB or TRX to move it. TokenPocket has three transfer moves for exactly that problem — here is the whole playbook, with the official guides linked at every step.</p>
+  <div class="cta">
+    <a class="btn" href="https://www.tokenpocket.pro/">Get TokenPocket</a>
+    <a class="btn ghost" href="#free">See the free routes</a>
+  </div>
+</div>
+
+<section id="moves">
+  <h2>One wallet. Three moves.</h2>
+  <p class="sub">Always check the fee shown in the app before confirming — supported tokens, eligibility and quotas can vary.</p>
+  <div class="grid">
+    <div class="card"><div class="num" style="color:var(--teal)">01</div><h3>Solana fee tokens</h3>
+      <p>Pay the Solana network fee with a supported token, right on the transfer screen.</p></div>
+    <div class="card"><div class="num" style="color:var(--blue)">02</div><h3>EVM + TRON alt fees</h3>
+      <p>Alternative fee payment across Ethereum, BNB Chain, Base, Polygon, Arbitrum and TRON.</p></div>
+    <div class="card"><div class="num" style="color:var(--gold)">03</div><h3>Free + subsidy</h3>
+      <p>Eligible free transfers every day, plus a TRON Daily Subsidy you claim before sending.</p></div>
+  </div>
+</section>
+
+<section id="solana">
+  <h2>Move 1 — Solana: pay the fee with a token</h2>
+  <p class="sub">Open your Solana wallet and start the transfer. On the transfer screen, open the network-fee payment method and select a supported token to cover the fee. Review the exact amount due on screen, then confirm — no SOL top-up run first.</p>
+  <p><a href="https://www.tokenpocket.pro/en/blog/how-to-use-stablecoin-gas-payment-service">Official guide: Stablecoin Gas Payment →</a></p>
+</section>
+
+<section id="evm-tron">
+  <h2>Move 2 — EVM + TRON: USDT can pay the way</h2>
+  <p class="sub">In <b>Network Fee</b>, tap <b>Payment Method</b> (or <b>Pay With</b>) and choose a stablecoin instead of the native token. Example: on TRON, pay the network fee with USDT or USDD where supported. Some EVM networks may first prompt you to upgrade to an EIP-7702 smart account — follow the on-screen steps. The fee is still a fee: check the amount and your balance before submitting.</p>
+  <p><a href="https://www.tokenpocket.pro/en/blog/how-to-use-stablecoin-gas-payment-service">Official guide: Stablecoin Gas Payment →</a></p>
+</section>
+
+<section id="free">
+  <h2>Move 3a — Two free transfers a day, on eligible routes</h2>
+  <p class="sub">Per TokenPocket's official gas-free guide. A transfer is free only when the screen shows “Gas-Free”, “Free” or “0”, and same-network transfers only — the recipient must support the same network and token.</p>
+  <table>
+    <tr><th>Network</th><th>Gas-free tokens</th></tr>
+    <tr><td>Ethereum</td><td><b>EURC</b></td></tr>
+    <tr><td>BNB Chain</td><td><b>USDT · USDC · USD1 · U</b></td></tr>
+    <tr><td>Polygon</td><td><b>USDT · USDC · DAI</b></td></tr>
+    <tr><td>Base</td><td><b>EURC · USDC</b></td></tr>
+    <tr><td>Solana (bonus)</td><td><b>USDT · USDC</b></td></tr>
+  </table>
+  <p style="margin-top:18px"><a href="https://www.tokenpocket.pro/en/blog/how-to-use-zero-gas-stablecoin-transfers-service">Official guide: Zero-Gas Stablecoin Transfers →</a></p>
+</section>
+
+<section id="subsidy">
+  <h2>Move 3b — TRON Daily Subsidy: claim first, then send</h2>
+  <p class="sub">TRC20-USDT transfers consume bandwidth and energy, so the fee can bite when your account is low on resources. The daily subsidy may cover up to 100% of the fee — but the pool is limited and first-come, first-served.</p>
+  <ol class="steps">
+    <li><b>Open your TRON wallet</b>, pick the asset, tap Transfer.</li>
+    <li><b>Tap “Subsidy”</b> on the transfer page, then <b>“Claim”</b>.</li>
+    <li><b>Enter recipient + amount</b>; review the network fee and subsidy deduction.</li>
+    <li><b>Confirm only when every detail is right.</b> If the daily pool is empty, check the next allocation.</li>
+  </ol>
+  <div class="note"><b>Honest fine print:</b> “up to 100%” is not a guarantee of a free transfer. The actual reduction depends on the available subsidy, transaction type, your bandwidth/energy, recipient status and network parameters — the app display wins.</div>
+  <p style="margin-top:18px"><a href="https://www.tokenpocket.pro/en/blog/how-to-claim-tron-transfer-subsidy">Official guide: TRON Daily Transfer Subsidy →</a></p>
+</section>
+
+<section>
+  <h2>The 10-second fee checklist</h2>
+  <div class="check">
+    <div><b>✓</b> Recipient address + network match (same network, same token).</div>
+    <div><b>✓</b> Fee line reads Gas-Free / Free / 0 — or you accept the amount shown.</div>
+    <div><b>✓</b> Free quota or subsidy actually applied on this screen.</div>
+    <div><b>✓</b> App updated from the official site: tokenpocket.pro.</div>
+    <div><b>✓</b> Never share your recovery phrase or private keys. Ever.</div>
+  </div>
+</section>
+
+<footer>
+  <p>Original creator entry for the TokenPocket Holiday Creator Challenge · @TokenPocket_TP · #TokenPocket #StablecoinWallet</p>
+  <p style="margin-top:8px">Fees, supported tokens and quotas are as shown in the TokenPocket app and its official guides. This page is educational, not financial advice. Download TokenPocket only from <a href="https://www.tokenpocket.pro/">tokenpocket.pro</a>.</p>
+</footer>
+</div>
+</body>
+</html>
